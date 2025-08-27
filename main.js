@@ -1,0 +1,11 @@
+TweenMax.from('.logo', { opacity: 0, x: -20, duration: 1});
+TweenMax.staggerFrom('.menu ul li', 1, { opacity: 0, x: -20}, 0.1);
+TweenMax.from('.icon-wrapper', { opacity: 0, x: -20, duration: 0.5}, 0.5);
+TweenMax.from('.hero-content h1', { opacity: 0, y: 50, duration: 1}, 0.5);
+TweenMax.from('.hero-content p', { opacity: 0, y: 50, duration: 1}, 0.8);
+TweenMax.from('.hero-content .shop-btn', { opacity: 0, y: 50, duration: 1}, 1);
+TweenMax.from('.hero-content .honey', { opacity: 0, duration: 1}, 1);
+TweenMax.from('.hero-content .bee', { opacity: 0, duration: 1}, 1);
+TweenMax.from('.product-img-wrapper .product1', { opacity: 0, x: -500}, 1);
+TweenMax.from('.product-img-wrapper .product2', { opacity: 0, y: 300}, 1);
+TweenMax.from('.product-img-wrapper .product3', { opacity: 0, x: 500}, 1);

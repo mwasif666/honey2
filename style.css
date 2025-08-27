@@ -1,0 +1,131 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff2df;
+}
+.hero-section nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 80%;
+    margin: auto;
+    padding: 0.5rem;
+}
+nav .logo{
+    flex-basis: 20%;
+}
+nav .logo a{
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: black;
+}
+nav .logo a span{
+    color: #f59f1e;
+}
+nav .menu{
+    flex-basis: 60%;
+    text-align: center;
+}
+nav .menu ul{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+nav .menu ul li{
+    display: inline-block;
+    margin: 0 0.8rem;
+}
+nav .menu li a{
+    text-decoration: none;
+    color: black;
+}
+nav .menu li a:hover{
+    color: #f59f1e;
+}
+nav .icon-wrapper{
+    display: flex;
+    flex-basis: 20%;
+    justify-content: end;
+}
+nav .icon-wrapper .search{
+    margin-right: 1.5rem;
+}
+nav .icon-wrapper i:hover{
+    color: #f59f1e;
+}
+.hero-content{
+    text-align: center;
+    position: relative;
+}
+.hero-content h1{
+    max-width: 70%;
+    margin: 4rem auto 1rem;
+    font-size: 4rem;
+    line-height: 1.2;
+}
+.hero-content p{
+    max-width: 40%;
+    margin: auto;
+    font-size: 1.2rem;
+}
+.shop-btn a{
+    text-decoration: none;
+    background-color: #f59f1e;
+    color: #fff;
+    padding: 0.7rem 1.5rem;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 2rem;
+}
+.shop-btn a:hover{
+    border: 1px solid #000;
+}
+.hero-content .honey{
+    position: absolute;
+    top: 26%;
+    left: 23%;
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(to right, #ffcf87, #ffe9c9);
+    border-radius: 100%;
+    padding: 1rem;
+}
+.hero-content .honey img{
+    width: 100%;
+}
+.hero-content .bee{
+    position: absolute;
+    top: 26%;
+    right: 23%;
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(to right, #ffcf87, #ffe9c9);
+    border-radius: 100%;
+    padding: 1rem;
+}
+.hero-content .bee img{
+    width: 100%;
+}
+.product-img-wrapper{
+    position: relative;
+    overflow-x: clip;
+}
+.product-img-wrapper img{
+    position: absolute;
+    width: 300px;
+}
+.product1{
+    left: 32%;
+    transform: translateX(-32%) rotate(350deg);
+    top: 90px;
+}
+.product2{
+    left: 50%;
+    transform: translateX(-50%);
+    top: 60px;
+}
+.product3{
+    left: 68%;
+    transform: translateX(-68%) rotate(10deg);
+    top: 90px;
+}
